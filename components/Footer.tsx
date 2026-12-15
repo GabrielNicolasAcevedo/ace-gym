@@ -2,7 +2,9 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>Footer</div>
+    <footer className='bg-orange-300 h-[80vh]' >
+      Footer
+    </footer>
   )
 }
 

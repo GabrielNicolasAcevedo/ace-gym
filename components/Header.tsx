@@ -1,8 +1,11 @@
 import React from 'react'
+import Nav from './Nav'
 
 const Header = () => {
   return (
-    <div>Header</div>
+    <header className='site-container'>
+      <Nav containerStyles='bg-red-300'/>
+    </header>
   )
 }
 

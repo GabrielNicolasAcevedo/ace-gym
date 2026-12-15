@@ -7,13 +7,13 @@ import Footer from "@/components/Footer"
 const oswald = Oswald({
   variable: "--font-oswald",
   subsets: ["latin"],
-  weight: [ '200', '300', '400', '500', '600', '700']
+  weight: ['200', '300', '400', '500', '600', '700']
 });
 
 const roboto = Roboto({
   variable: "--font-roboto",
   subsets: ["latin"],
-  weight: [ '100', '300', '400', '500', '700', '900']
+  weight: ['100', '300', '400', '500', '700', '900']
 });
 
 
@@ -29,11 +29,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className="bg-gray-200">
       <body className={`${oswald.variable} ${roboto.variable} border-black max-w-[1920px] mx-auto bg-white antialiased`}>
-        <Header/>
+        <Header />
         {children}
-        <Footer/>
-
-        </body>
+        <Footer />
+      </body>
     </html>
   );
 }
