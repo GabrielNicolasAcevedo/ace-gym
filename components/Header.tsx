@@ -57,23 +57,45 @@ const Header = () => {
         </ScrollLink>
 
         {/** Desktop Nav - Hidden on small devices */}
-        <Nav containerStyles='gap-4 hidden xl:flex text-white' />
+        <Nav
+          containerStyles='
+          text-white text-base uppercase font-medium 
+          gap-4 
+          hidden xl:flex 
+          transition-all duration-300
+        ' />
 
-        {/** Hide/Open Menu Btn */}
-
-        <button
-          type='button'
-          onClick={() => setOpenNav(prev => !prev)}
-          className='text-white xl:hidden'
-          aria-label={openNav ? "Cerra menú" : "Abrir menú"}
-          aria-expanded={openNav}
-          aria-controls="mobile-navigation"
-        >
-          {openNav
-            ? <MdClose className='text-4xl' />
-            : <MdMenu className='text-4xl' />
-          }
-        </button>
+          <div className='text-white flex items-center gap-4'>
+            <button
+              className='
+              hover:text-accent text-base uppercase
+              transition-all duration-300 '
+            >
+              ingresar
+            </button>
+            <button
+              className='
+              hover:text-accent text-base uppercase 
+              transition-all duration-300'
+            >
+              registrarse
+            </button>
+          {/** Hide/Open Menu Btn */}
+          <button
+            type='button'
+            onClick={() => setOpenNav(prev => !prev)}
+            className='text-white xl:hidden'
+            aria-label={openNav ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={openNav}
+            aria-controls="mobile-navigation"
+            aria-hidden={!openNav}
+          >
+            {openNav
+              ? <MdClose className='text-4xl' />
+              : <MdMenu className='text-4xl' />
+            }
+          </button>
+        </div>
       </div>
 
       {/** Mobile Nav - Hidden on large devices */}
@@ -85,10 +107,10 @@ const Header = () => {
           overflow-hidden
           flex flex-col text-center gap-6 
           bg-primary text-white 
-          transition-[max-height, padding] duration-300 ease-in-out
-          xl:hidden `} 
-          onLinkClick={()=>setOpenNav(false)}
-          />
+          transition-[max-height,padding] duration-300 ease-in-out
+          xl:hidden `}
+        onLinkClick={() => setOpenNav(false)}
+      />
 
     </header>
   )
