@@ -27,7 +27,7 @@
   --breakpoint-xl: 1400px;
 
   /* Background images */
-  --background-image-hero: url("/assets/img/hero/bg.png");
+  --background-image-hero: url("/assets/img/hero/bg-hero.png");
   --background-image-membership: url("/assets/img/membership/bg.png");
 
   /* Gradients */
