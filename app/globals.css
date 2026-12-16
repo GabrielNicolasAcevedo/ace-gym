@@ -8,17 +8,17 @@
   --font-oswald: "Oswald", sans-serif;
 
   /* Brand colors */
---color-primary: #0B0A0F;
---color-primary-100: #19151F;
---color-primary-200: #292330;
---color-primary-300: #393344;
+  --color-primary: #0B0A0F;
+  --color-primary-100: #19151F;
+  --color-primary-200: #292330;
+  --color-primary-300: #393344;
 
---color-accent: #8B2BE2;
---color-accent-light: #B65CFA;
---color-accent-soft: #D8B9FF;
+  --color-accent: #8B2BE2;
+  --color-accent-light: #B65CFA;
+  --color-accent-soft: #D8B9FF;
 
---color-text-main: #F5F3F7;
---color-text-muted: #A8A1B1;
+  --color-text-main: #F5F3F7;
+  --color-text-muted: #A8A1B1;
 
   /* Container breakpoints */
   --breakpoint-sm: 640px;
@@ -74,4 +74,8 @@
   .h5 {
     @apply text-[22px];
   }
+}
+
+.active {
+  @apply text-accent-light;
 }

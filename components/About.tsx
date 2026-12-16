@@ -2,8 +2,11 @@ import React from 'react'
 
 const About = () => {
   return (
-    <section className='bg-blue-300 h-screen'>
-        About
+    <section 
+    id="about"
+    className='bg-blue-300 h-screen w-full' 
+    >
+        Nosotros
     </section>
   )
 }

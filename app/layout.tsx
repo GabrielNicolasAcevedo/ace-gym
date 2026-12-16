@@ -19,8 +19,8 @@ const roboto = Roboto({
 
 
 export const metadata: Metadata = {
-  title: "SC Fit Gym",
-  description: "Sabrina Carrizo Fit Gym",
+  title: "Ace Gym",
+  description: "Acevedo Gym",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -28,9 +28,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className="bg-gray-200">
-      <body className={`${oswald.variable} ${roboto.variable} border-black max-w-[1920px] mx-auto bg-white antialiased`}>
+      <body className={`${oswald.variable} ${roboto.variable} min-h-screen flex flex-col bg-white antialiased`}>
         <Header />
+        <main className="flex-1">
         {children}
+        </main>
         <Footer />
       </body>
     </html>
