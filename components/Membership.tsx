@@ -12,7 +12,7 @@ export const Membership = () => {
       whileInView={"show"}
       viewport={{ once: false, amount: 0.2 }}
       id="prices"
-      className='relative py-8 xl:py-0 lg:h-[95vh] bg-membership bg-cover bg-center'>
+      className='relative py-8 xl:py-0 lg:min-h-[95vh] flex items-center bg-membership bg-cover bg-center'>
       {/** Overlay */}
       <div className="absolute inset-0 bg-black/60" />
 

@@ -15,7 +15,7 @@ const Team = () => {
   return (
     <section
       id="team"
-      className='py-12 xl:min-h-[110vh] ' >
+      className='py-12  ' >
       <div className="site-container h-full flex flex-col items-center justify-center">
         <motion.h2
           variants={fadeIn("down", 0.2)}
