@@ -81,8 +81,8 @@
 }
 
 .swiper-pagination .swiper-pagination-bullet {
-  width: 14px !important;
-  height: 14px !important;
+  width: 8px !important;
+  height: 8px !important;
   background-color: var(--color-accent-soft) !important;
   opacity: 0.5 !important;
   margin: 0 6px !important;
