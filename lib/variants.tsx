@@ -27,3 +27,27 @@ export const fadeIn = (
     },
   };
 };
+
+export const statsContainerVariant : Variants = {
+  hidden: { opacity: 0 },
+  show: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.4,
+      duration: 0.5,
+      ease: "linear",
+    }
+  }
+}
+
+export const statsItem : Variants = {
+  hidden: { y: 20, opacity: 0 },
+  show: {
+    y: 0,
+    opacity: 1,
+    transition: {
+      duration: 0.5,
+      ease: [0.25, 0.6, 0.3, 0.8]
+    }
+  }
+}
