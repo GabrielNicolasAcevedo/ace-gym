@@ -44,7 +44,7 @@ const HeroSlider = () => {
                             variants={fadeIn("up", 0.6)}
                             initial="hidden"
                             animate="show"
-                            className="text-white italic text-center xl:text-left mb-4"
+                            className="text-white text-lg italic text-center xl:text-left mb-4"
                         >
                             No importa dónde estés hoy. Lo importante es dar el primer paso. Empezá a entrenar, superá tus propios límites y construí hábitos que te hagan sentir mejor.
                          </motion.p>

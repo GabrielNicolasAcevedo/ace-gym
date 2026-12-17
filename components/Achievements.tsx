@@ -10,7 +10,7 @@ import { fadeIn, statsItem, statsContainerVariant } from "@/lib/variants";
 const Achievements = () => {
 
     const ref = useRef(null)
-    const isInView = useInView(ref)
+    const isInView = useInView(ref, { once: false, amount: 0.2 })
 
     return (
         <section>
@@ -20,7 +20,7 @@ const Achievements = () => {
                     variants={statsContainerVariant}
                     initial="hidden"
                     whileInView={"show"}
-                    viewport={{ once: true, amount: 0.6 }}
+                    viewport={{ once: false, amount: 0.6 }}
                     className="grid grid-cols-2 md:grid-cols-4 gap-16"
                 >
                     {stats.map((stat) => (

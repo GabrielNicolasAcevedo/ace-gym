@@ -28,7 +28,7 @@ const About = () => {
             initial="hidden"
             whileInView="show"
             viewport={{ once: false, amount: 0.2 }}
-            className="max-w-[600px] mx-auto text-center"
+            className="max-w-[600px] mx-auto text-center text-xl"
           >
             Somos un espacio pensado para que entrenes cómodo, motivado y con el acompañamiento que necesitás para superar tus propios límites día a día.
           </motion.p>
@@ -43,7 +43,7 @@ const About = () => {
           {aboutCards.map((card, index) => (
             <div
               key={card.title}
-              className="flex flex-col justify-center items-center gap-4 border border-gray-200 p-10 rounded-sm"
+              className="flex flex-col justify-center items-center gap-4 border border-gray-200 p-10 rounded-sm text-lg"
             >
               <div className="text-4xl bg-primary-100 text-white w-[80px]
               h-[80px] rounded-full flex items-center justify-center ">{card.icon}</div>
