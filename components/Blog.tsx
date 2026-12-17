@@ -1,9 +1,148 @@
-import React from 'react'
+"use client"
+
+// import swiper components & style
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
+import "swiper/css/pagination";
+
+import CustomButton from "./CustomButton";
+import SwiperNavButtons from "./SwiperNavButtons";
+
+import { motion } from "motion/react";
+import { fadeIn } from "@/lib/variants";
+import Image from "next/image";
+import Link from "next/link";
+
+const blogData = [
+  {
+    img: "/assets/img/blog/post1.jpg",
+    date: "10 de marzo, 2026",
+    title: "Cómo calcular tus macros paso a paso",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post2.jpg",
+    date: "18 de marzo, 2026",
+    title: "5 errores comunes al empezar musculación",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post3.jpg",
+    date: "25 de marzo, 2026",
+    title: "Qué comer antes y después de entrenar",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post4.jpg",
+    date: "2 de abril, 2026",
+    title: "Cardio o pesas: ¿qué conviene hacer primero?",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post1.jpg",
+    date: "9 de abril, 2026",
+    title: "Cómo armar una rutina de 3 días efectiva",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post2.jpg",
+    date: "16 de abril, 2026",
+    title: "Guía básica de suplementos: creatina y proteína",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post3.jpg",
+    date: "23 de abril, 2026",
+    title: "La importancia del descanso para ganar fuerza",
+    href: "#blog",
+  },
+  {
+    img: "/assets/img/blog/post4.jpg",
+    date: "30 de abril, 2026",
+    title: "Cómo mantener la constancia todo el año",
+    href: "#blog",
+  },
+];
+
 
 const Blog = () => {
   return (
-    <section id="blog" className='h-screen bg-emerald-300'>
-        Blog
+    <section
+      id="blog"
+      className='bg-primary-300 text-white py-24'>
+      <div className="site-container">
+        <motion.h2 
+        variants={fadeIn("up", 0.4)}
+        initial="hidden"
+        whileInView={"show"}
+        viewport={{once: false, amount: 0.2}}
+        className="h2 text-center mb-8">
+          Blogs
+        </motion.h2>
+
+        <motion.div
+        variants={fadeIn("up", 0.6)}
+        initial="hidden"
+        whileInView={"show"}
+        viewport={{once: false, amount: 0.2}}
+        >
+          <Swiper
+            slidesPerView={1}
+            spaceBetween={30}
+            breakpoints={{
+              768: {
+                slidesPerView: 2,
+                spaceBetween: 15,
+              },
+              1024: {
+                slidesPerView: 3,
+                spaceBetween: 15,
+              },
+              1400: {
+                slidesPerView: 4,
+              }
+            }}
+            className="min-h-[430px] md:max-w-[660px] lg:max-w-none mb-8 "
+          >
+            {blogData.map((post, index) => (
+              <SwiperSlide key={index}>
+                <div className="flex flex-col justify-center h-full max-w-[320px] mx-auto">
+                  <Image
+                    src={post.img}
+                    width={320}
+                    height={266}
+                    alt=""
+                    className="mb-6 object-cover rounded-lg"
+                  />
+                  <div className="flex flex-col items-start">
+                    <p className="max-w-[380px] uppercase text-[12px] tracking-wider text-text-muted mb-1 ">{post.date}</p>
+                    <Link href={post.href} className="hover:text-accent transition-all duration-300" >
+                      <h5 className="h5">{post.title}</h5>
+                    </Link>
+                  </div>
+                </div>
+              </SwiperSlide>
+            ))}
+            <SwiperNavButtons
+              btnStyles="bg-accent-light text-white w-[56px] h-[56px] flex justify-center items-center hover:bg-accent transition-all duration-300 rounded-lg cursor-pointer"
+              iconStyles="text-2xl"
+              containerStyles="absolute left-0 right-0 top-[105px] w-full max-w-[370px] sm:max-w-[620px] md:max-w-[960px] xl:max-w-[1320px] mx-auto z-50 flex justify-between gap-1 pointer-events-auto"
+            />
+          </Swiper>
+        </motion.div>
+
+        <motion.div
+        variants={fadeIn("up", 0.8)}
+        initial="hidden"
+        whileInView={"show"}
+        viewport={{once: true, amount: 0.2}}
+        >
+          <CustomButton
+            text="Ver más"
+            containerStyles="block w-[196px] h-[62px] mx-auto font-bold "
+          />
+        </motion.div>
+      </div>
     </section>
   )
 }

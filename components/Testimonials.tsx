@@ -66,6 +66,7 @@ const Testimonials = () => {
           className="h2 text-center mb-8">
           Nuestros testimonios
         </motion.h2>
+        
         <motion.div
           variants={fadeIn("up", 0.6)}
           initial="hidden"
